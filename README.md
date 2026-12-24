@@ -17,7 +17,7 @@ Welcome to my cybersecurity portfolio showcasing network security labs, configur
 
 ## Featured Cybersecurity Labs & Projects
 
-### [Enterprise SOC & Network Security Monitoring Lab](https://github.com)
+### [Enterprise SOC & Network Security Monitoring Lab](https://github.com/emmanuelmgbeahuru/Enterprise-SOC--Network-Security-Monitoring-Lab)
 * **Environment:** Hyper-V Virtual Lab (Security Onion 3.3.0, Windows 11 Pro)
 * **Overview:** Built an isolated SOC monitoring lab, established a clean Security Onion alert baseline, and configured static IPv4 networking and ICMP firewall rules on a Windows 11 endpoint for connectivity verification.
 * **Key Skills:** Network Security Monitoring (NSM), SIEM Baseline Analysis, Virtualization (Hyper-V), Windows Firewall Configuration
